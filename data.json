@@ -1,19 +1,43 @@
 [
   {
-    "id": "scraped-wepropel-research-grant-competition-4-7fcf90c09a",
-    "titulo": "Research Grant Competition 4",
-    "donante": "Global Centre on Biodiversity for Climate (GCBC)",
+    "id": "scraped-wepropel-the-conservation-food-health-foundation-454c0a5f6c",
+    "titulo": "The Conservation, Food & Health Foundation",
+    "donante": "The Conservation, Food & Health Foundation",
     "fuente": "Oportunidades Propel",
     "sector": "Ambiente / Sostenibilidad",
     "dimension": "ambiental",
-    "presupuesto_usd": 0,
-    "fecha_cierre": "2026-11-30",
+    "presupuesto_usd": 50000,
+    "fecha_cierre": "2026-12-22",
     "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Colombia mencionada ✓",
-    "afinidad_pivot": 88,
-    "pivot": "Grant de investigación para organizaciones sin fines de lucro que buscan abordar las causas de la pérdida de biodiversidad y la degradación de los ecosistemas en la Amazonía, la cuenca del Congo y el Triángulo de Coral. Financia proyectos de 24 a 48 meses que investiguen las dinámicas socioecológicas, los mercados y flujos financieros, y los sistemas de gobernanza relacionados con la biodiversidad, con el objetivo de fortalecer la resiliencia climática y reducir la pobreza.",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 81,
+    "pivot": "Convocatoria de grants competitivos dirigida a organizaciones no gubernamentales, académicas y de la sociedad civil en América Latina, el Caribe, África, Asia y Medio Oriente. Financia investigación aplicada, proyectos piloto, asistencia técnica y formación en tres áreas: conservación ambiental, agricultura y seguridad alimentaria, y salud pública con énfasis en salud reproductiva. Prioriza iniciativas innovadoras con potencial de replicación y escala, que fortalezcan capacidades locales, influyan en políticas públicas y aborden temas subfinanciados. Es especialmente relevante para organizaciones en etapa temprana que buscan construir trayectoria para atraer financiamiento mayor en el futuro",
     "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://gcbc.metricsled.com/",
+    "fuente_url": "https://cfhfoundation.grantsmanagement08.com/",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "fondo",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-01T01:04:20.729Z"
+  },
+  {
+    "id": "scraped-wepropel-apoyos-de-respuesta-rapida-para-defensoras-y--f99b15ed34",
+    "titulo": "Apoyos de Respuesta Rápida para Defensoras y Movimientos Feministas 2026",
+    "donante": "FAU-LAC",
+    "fuente": "Oportunidades Propel",
+    "sector": "Desarrollo social / Derechos",
+    "dimension": "social",
+    "presupuesto_usd": 3300000,
+    "fecha_cierre": "2026-12-31",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 81,
+    "pivot": "Financiamiento directo no reembolsable de acción urgente para organizaciones, colectivos y movimientos liderados por mujeres, disidencias sexo-genéricas y comunidades racializadas en América Latina y el Caribe. Ofrece dos líneas: protección y seguridad para defensoras en riesgo, y oportunidad para acciones estratégicas que avancen o prevengan retrocesos en derechos. Convocatoria permanente con respuesta en 10 días hábiles.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://sigueme.fondoaccionurgente.org.co/",
     "tags": [
       "RASTREO EN VIVO",
       "OPORTUNIDADES PROPEL"
@@ -21,79 +45,7 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.604Z"
-  },
-  {
-    "id": "scraped-wepropel-terre-de-femmes-international-award-2027-8a0a63880c",
-    "titulo": "Terre de Femmes International Award 2027",
-    "donante": "Yves Rocher Foundation",
-    "fuente": "Oportunidades Propel",
-    "sector": "Ambiente / Sostenibilidad",
-    "dimension": "ambiental",
-    "presupuesto_usd": 0,
-    "fecha_cierre": "2026-11-30",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 74,
-    "pivot": "Premio dirigido a mujeres que lideran proyectos de conservación de árboles en ciudades, a través de organizaciones sin fines de lucro. Ofrece financiamiento y acceso a una comunidad de mujeres comprometidas con el medioambiente.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://www.yves-rocher-fondation.org/en/how-to-apply-for-the-international-award/",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.604Z"
-  },
-  {
-    "id": "scraped-wepropel-catalyst-fellowship-2027-d7481ac190",
-    "titulo": "Catalyst Fellowship 2027",
-    "donante": "EDSAFE AI Alliance",
-    "fuente": "Oportunidades Propel",
-    "sector": "Educación / Juventud",
-    "dimension": "social",
-    "presupuesto_usd": 0,
-    "fecha_cierre": "2026-11-30",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 74,
-    "pivot": "Fellowship de liderazgo dirigido a docentes, directivos escolares, profesionales de tecnología, responsables de políticas públicas y líderes comunitarios de cualquier país interesados en la inteligencia artificial aplicada a la educación. Ofrece talleres interactivos, mentoría de especialistas. aprendizaje colaborativo y apoyo para desarrollar un proyecto práctico que promueva el uso seguro, ético y equitativo de la IA.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://www.edsafeai.org/fellowship",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.606Z"
-  },
-  {
-    "id": "scraped-wepropel-green-spark-fund-2a760e48a0",
-    "titulo": "Green Spark Fund",
-    "donante": "Communities for Nature",
-    "fuente": "Oportunidades Propel",
-    "sector": "Ambiente / Sostenibilidad",
-    "dimension": "ambiental",
-    "presupuesto_usd": 0,
-    "fecha_cierre": "2026-11-30",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 74,
-    "pivot": "Grant para organizaciones de base y grupos comunitarios que desarrollan iniciativas de conservación ambiental y fortalecimiento comunitario. Ofrece financiamiento inicial, mentoría y acompañamiento a largo plazo para que líderes locales transformen sus ideas en acciones ambientales duraderas, fortalezcan sus organizaciones y generen un impacto duradero.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://communitiesfornature.org/green-spark-fund-apply/",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.607Z"
+    "capturado_en": "2026-12-01T01:04:20.730Z"
   },
   {
     "id": "scraped-wepropel-echidna-global-scholar-visiting-fellowship-20-84045544d9",
@@ -117,7 +69,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.609Z"
+    "capturado_en": "2026-12-01T01:04:20.723Z"
   },
   {
     "id": "scraped-wepropel-climate-intervention-environmental-impact-fun-837a8e5a7b",
@@ -141,7 +93,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.610Z"
+    "capturado_en": "2026-12-01T01:04:20.724Z"
   },
   {
     "id": "scraped-wepropel-nature-culture-fellowship-program-a7798482b0",
@@ -165,7 +117,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.610Z"
+    "capturado_en": "2026-12-01T01:04:20.724Z"
   },
   {
     "id": "scraped-wepropel-2027-crowder-messersmith-conservation-fund-1c73c8b2a1",
@@ -189,7 +141,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.611Z"
+    "capturado_en": "2026-12-01T01:04:20.725Z"
   },
   {
     "id": "scraped-wepropel-convocatoria-de-proyectos-2027-c241c21ce0",
@@ -213,7 +165,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.612Z"
+    "capturado_en": "2026-12-01T01:04:20.726Z"
   },
   {
     "id": "scraped-wepropel-erase-indifference-challenge-2026-09b7f671ff",
@@ -237,7 +189,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.613Z"
+    "capturado_en": "2026-12-01T01:04:20.726Z"
   },
   {
     "id": "scraped-wepropel-movenow-social-innovation-challenge-2026-9cfbea823f",
@@ -261,23 +213,23 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.614Z"
+    "capturado_en": "2026-12-01T01:04:20.728Z"
   },
   {
-    "id": "scraped-wepropel-premio-carlos-slim-en-salud-2027-b5aa7f0b22",
-    "titulo": "Premio Carlos Slim en Salud 2027",
-    "donante": "Fundación Carlos Slim",
+    "id": "scraped-wepropel-div-fund-request-for-proposals-2026-927176e5ef",
+    "titulo": "DIV Fund Request for Proposals 2026",
+    "donante": "DIV Fund",
     "fuente": "Oportunidades Propel",
-    "sector": "Salud / Bienestar",
-    "dimension": "social",
-    "presupuesto_usd": 100000,
-    "fecha_cierre": "2026-11-30",
+    "sector": "Ambiente / Sostenibilidad",
+    "dimension": "ambiental",
+    "presupuesto_usd": 4000000,
+    "fecha_cierre": "2026-12-31",
     "estado": "CONVOCATORIA VIGENTE",
     "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 72,
-    "pivot": "Premio que reconoce a instituciones sin fines de lucro e investigadores cuyo trabajo haya contribuido a mejorar la salud de la población de América Latina y el Caribe, mediante programas de atención, prevención, investigación o formación de profesionales de la salud.",
+    "afinidad_pivot": 74,
+    "pivot": "Fondo de financiamiento que apoya innovaciones con potencial de mejorar la vida de personas en situación de pobreza en países de ingresos bajos y medios. Ofrece grants en tres etapas progresivas, desde el pilotaje hasta el escalamiento, a organizaciones que trabajen en cualquier sector con soluciones medibles, costo-efectivas y con capacidad de llegar a millones de personas. Es relevante para organizaciones que ya tienen una innovación post-prototipo y buscan financiamiento para probarla, generar evidencia de impacto o escalarla de manera sostenible.",
     "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://fundacioncarlosslim.org/inicio-la-xx-convocatoria-para-los-premios-carlos-slim-en-salud/",
+    "fuente_url": "https://www.div.fund/apply",
     "tags": [
       "RASTREO EN VIVO",
       "OPORTUNIDADES PROPEL"
@@ -285,23 +237,23 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.602Z"
+    "capturado_en": "2026-12-01T01:04:20.731Z"
   },
   {
-    "id": "scraped-wepropel-the-pollination-project-daily-grant-7665801bca",
-    "titulo": "The Pollination Project – Daily Grant",
-    "donante": "The Pollination Project",
+    "id": "scraped-wepropel-fondo-de-innovacion-para-el-desarrollo-649f3cd09c",
+    "titulo": "Fondo de Innovación para el Desarrollo",
+    "donante": "Fund for Innovation in Development (FID)",
     "fuente": "Oportunidades Propel",
-    "sector": "Desarrollo social / Derechos",
-    "dimension": "social",
-    "presupuesto_usd": 500,
-    "fecha_cierre": "2026-11-30",
+    "sector": "Ambiente / Sostenibilidad",
+    "dimension": "ambiental",
+    "presupuesto_usd": 0,
+    "fecha_cierre": "2026-12-31",
     "estado": "CONVOCATORIA VIGENTE",
     "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 67,
-    "pivot": "Grant para personas, grupos informales y organizaciones sin fines de lucro que desarrollen iniciativas de base en etapa inicial y ya hayan comenzado a implementarlas. Además del apoyo financiero, brinda acompañamiento, conexión con otros financiadores y visibilidad dentro de una comunidad global de agentes de cambio.",
+    "afinidad_pivot": 74,
+    "pivot": "Grant que financia soluciones con alto potencial de impacto para luchar contra la pobreza y las desigualdades en los países de ingresos bajos o medianos. Opera con un enfoque por etapas para ajustar el monto de financiamiento al nivel de evidencia de impacto, costo-efectividad y potencial de escalamiento.",
     "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://thepollinationproject.org/apply/",
+    "fuente_url": "https://fundinnovation.wiin.io/en/applications/application",
     "tags": [
       "RASTREO EN VIVO",
       "OPORTUNIDADES PROPEL"
@@ -309,7 +261,79 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.603Z"
+    "capturado_en": "2026-12-01T01:04:20.732Z"
+  },
+  {
+    "id": "scraped-wepropel-gilead-corporate-giving-576c83ed59",
+    "titulo": "Gilead Corporate Giving",
+    "donante": "Gilead",
+    "fuente": "Oportunidades Propel",
+    "sector": "Educación / Juventud",
+    "dimension": "social",
+    "presupuesto_usd": 0,
+    "fecha_cierre": "2026-12-31",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 74,
+    "pivot": "Grant para organizaciones sin fines de lucro que mejoren el acceso a la salud mediante alianzas y participación comunitaria. Se priorizan proyectos que aborden necesidades médicas no cubiertas, con foco regional en VIH y enfermedades hepáticas. Orientado a iniciativas que aumenten la concientización, fortalezcan la detección y el tamizaje, y mejoren la continuidad de atención. También impulsa educación para pacientes y profesionales de la salud, así como el fortalecimiento de capacidades clínicas y comunitarias.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://www.gilead.com/responsibility/giving-at-gilead/corporate-giving/how-to-apply-for-funding",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "fondo",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-01T01:04:20.732Z"
+  },
+  {
+    "id": "scraped-wepropel-aws-nonprofit-credit-program-8c3b33ea05",
+    "titulo": "AWS Nonprofit Credit Program",
+    "donante": "Amazon Web Services",
+    "fuente": "Oportunidades Propel",
+    "sector": "Educación / Juventud",
+    "dimension": "social",
+    "presupuesto_usd": 5000,
+    "fecha_cierre": "2026-12-31",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 74,
+    "pivot": "Crédito promocional en especie para organizaciones sin fines de lucro que buscan reducir costos al usar servicios de computación en la nube. Está orientado a apoyar el despliegue de infraestructura y herramientas digitales para operaciones como sitios web, recaudación de fondos y gestión de datos. El apoyo se canaliza mediante TechSoup y organizaciones aliadas, lo que facilita el acceso a recursos de Amazon Web Services para entidades calificadas. Es especialmente útil para organizaciones que necesitan escalar capacidades tecnológicas y mejorar eficiencia operativa sin inversión inicial en infraestructura física.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://aws.amazon.com/es/government-education/nonprofits/nonprofit-credit-program/",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "fondo",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-01T01:04:20.733Z"
+  },
+  {
+    "id": "scraped-wepropel-aws-social-impact-credits-2026-c3185dceef",
+    "titulo": "AWS Social Impact Credits 2026",
+    "donante": "AWS",
+    "fuente": "Oportunidades Propel",
+    "sector": "Educación / Juventud",
+    "dimension": "social",
+    "presupuesto_usd": 10000,
+    "fecha_cierre": "2026-12-31",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 74,
+    "pivot": "Hasta $10,000 en créditos promocionales de AWS para organizaciones que desarrollen soluciones basadas en la nube e inteligencia artificial con impacto social positivo en las áreas de educación, salud o resiliencia climática. Dirigido a quienes aborden desigualdades y beneficien a poblaciones desatendidas. Los créditos se destinan a cubrir el uso de servicios elegibles de AWS relacionados con el proyecto.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://pulse.amazon/application/9XSD9BPP?source=education",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "fondo",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-01T01:04:20.733Z"
   },
   {
     "id": "scraped-wepropel-thrive-seed-grant-6dd22bcb3e",
@@ -333,7 +357,31 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.608Z"
+    "capturado_en": "2026-12-01T01:04:20.722Z"
+  },
+  {
+    "id": "scraped-wepropel-request-for-proposals-incubation-22203170f9",
+    "titulo": "Request for Proposals: Incubation",
+    "donante": "Coefficient Giving",
+    "fuente": "Oportunidades Propel",
+    "sector": "Salud / Bienestar",
+    "dimension": "social",
+    "presupuesto_usd": 20000,
+    "fecha_cierre": "2026-12-18",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 67,
+    "pivot": "Grant dirigido a incubadoras y aceleradoras existentes, así como a personas y equipos que buscan crear nuevas incubadoras de organizaciones de alto impacto. Ofrece financiamiento para desarrollar y escalar programas de incubación, seleccionar y formar fundadores y apoyar el lanzamiento y crecimiento de organizaciones con una alta relación costo-efectividad.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://coefficientgiving.org/funds/effective-giving-and-careers/request-for-proposals-incubation/",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "fondo",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-01T01:04:20.729Z"
   },
   {
     "id": "scraped-wepropel-ai-for-changemakers-program-2025-da023f4ab3",
@@ -357,7 +405,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.615Z"
+    "capturado_en": "2026-12-01T01:04:20.734Z"
   },
   {
     "id": "scraped-wepropel-microgrants-for-ecosystem-restoration-2026-c2785389a1",
@@ -381,79 +429,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.615Z"
-  },
-  {
-    "id": "scraped-wepropel-eu-lac-digital-accelerator-open-call-1d88d96b8b",
-    "titulo": "EU-LAC Digital Accelerator Open Call",
-    "donante": "Fundación EU-LAC",
-    "fuente": "Oportunidades Propel",
-    "sector": "Tecnología / Innovación",
-    "dimension": "social",
-    "presupuesto_usd": 0,
-    "fecha_cierre": "2026-11-30",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 65,
-    "pivot": "Programa de aceleración dirigido a alianzas entre empresas y startups, scaleups o pymes tecnológicas de Europa, Latinoamérica y el Caribe que desarrollen soluciones digitales. Ofrece servicios de aceleración y financiamiento para startups que desarrollen una prueba de concepto con su empresa asociada",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://eulacdigitalaccelerator.com/open-call/",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.603Z"
-  },
-  {
-    "id": "scraped-wepropel-vanguard-fellowship-2027-f6ec7a3baa",
-    "titulo": "Vanguard Fellowship 2027",
-    "donante": "EDSAFE AI Alliance",
-    "fuente": "Oportunidades Propel",
-    "sector": "Educación / Juventud",
-    "dimension": "social",
-    "presupuesto_usd": 0,
-    "fecha_cierre": "2026-11-30",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 65,
-    "pivot": "Fellowship de 12 meses para docentes, directivos escolares y profesionales que trabajan en educación primaria y secundaria. Ofrece talleres virtuales, mentoría y aprendizaje entre pares para fortalecer el uso seguro y responsable de la inteligencia artificial en las escuelas. Los participantes desarrollan un proyecto práctico relacionado con la implementación de IA en sus entornos educativos.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://www.edsafeai.org/fellowship",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.605Z"
-  },
-  {
-    "id": "scraped-wepropel-women-in-ai-fellowship-2027-4ab4b64a4f",
-    "titulo": "Women in AI Fellowship 2027",
-    "donante": "EDSAFE AI Alliance",
-    "fuente": "Oportunidades Propel",
-    "sector": "Educación / Juventud",
-    "dimension": "social",
-    "presupuesto_usd": 0,
-    "fecha_cierre": "2026-11-30",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 65,
-    "pivot": "Fellowship de 12 meses para mujeres que trabajan en tecnología, inteligencia artificial, educación, investigación o políticas educativas. Ofrece talleres virtuales, mentoría y aprendizaje entre pares para desarrollar un proyecto práctico que fortalezca su liderazgo e impulse el uso seguro, ético y equitativo de la inteligencia artificial en educación.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://www.edsafeai.org/fellowship",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.607Z"
+    "capturado_en": "2026-12-01T01:04:20.735Z"
   },
   {
     "id": "scraped-wepropel-nextgen-higher-education-grant-8b1ac29d6b",
@@ -477,7 +453,31 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.614Z"
+    "capturado_en": "2026-12-01T01:04:20.727Z"
+  },
+  {
+    "id": "scraped-wepropel-irena-for-climate-investment-platform-f94e1f12a9",
+    "titulo": "IRENA for Climate Investment Platform",
+    "donante": "IRENA",
+    "fuente": "Oportunidades Propel",
+    "sector": "Ambiente / Sostenibilidad",
+    "dimension": "ambiental",
+    "presupuesto_usd": 0,
+    "fecha_cierre": "2026-12-31",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 65,
+    "pivot": "Plataforma de asistencia técnica y facilitación de proyectos que apoya el desarrollo y escalamiento de tecnologías de energía renovable para mejorar su preparación comercial y su acceso a financiamiento. Ofrece acompañamiento a proponentes de proyectos para avanzar hacia la factibilidad y facilitar el “matchmaking” con instituciones financieras registradas. Está orientada a proyectos en países en desarrollo y se implementa mediante ciclos regulares de foros de inversión por subregiones. También articula capacidades de socios que aportan inversiones, asistencia técnica, academia o investigación para acelerar la transición energética limpia.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://www.irena.org/Energy-Transition/Partnerships/CIP",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "fondo",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-01T01:04:20.734Z"
   },
   {
     "id": "scraped-premios-portafolio-premios-portafolio-2026-6c0d0fa3ff",
@@ -501,7 +501,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "premios-portafolio",
-    "capturado_en": "2026-11-30T06:14:01.065Z"
+    "capturado_en": "2026-12-01T01:04:14.445Z"
   },
   {
     "id": "scraped-wepropel-yale-world-fellows-2027-eb85526a6c",
@@ -525,7 +525,31 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-11-30T06:14:07.612Z"
+    "capturado_en": "2026-12-01T01:04:20.725Z"
+  },
+  {
+    "id": "scraped-wepropel-fal-research-grants-065025a43b",
+    "titulo": "fal Research Grants",
+    "donante": "fal.ai",
+    "fuente": "Oportunidades Propel",
+    "sector": "Tecnología / Innovación",
+    "dimension": "social",
+    "presupuesto_usd": 0,
+    "fecha_cierre": "2026-12-31",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 58,
+    "pivot": "Programa de apoyo en especie que otorga acceso gratuito a recursos de cómputo de alto rendimiento, específicamente Unidades de Procesamiento Gráfico (GPUs), dentro de la plataforma fal.ai, dirigido a investigadores y desarrolladores que trabajen en proyectos de inteligencia artificial (IA) de código abierto (open source). Está abierto tanto a investigadores con experiencia formal como a desarrolladores autodidactas, priorizando el impacto del proyecto y su alineación con la innovación abierta en inteligencia artificial (IA). No exige titulación académica y recibe postulaciones de forma continua.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://fal.ai/grants",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "fondo",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-01T01:04:20.731Z"
   },
   {
     "id": "avery-dennison-foundation-manual",
