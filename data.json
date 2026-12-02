@@ -21,7 +21,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.110Z"
+    "capturado_en": "2026-12-02T01:14:05.291Z"
   },
   {
     "id": "scraped-wepropel-apoyos-de-respuesta-rapida-para-defensoras-y--f99b15ed34",
@@ -45,103 +45,7 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.111Z"
-  },
-  {
-    "id": "scraped-wepropel-echidna-global-scholar-visiting-fellowship-20-84045544d9",
-    "titulo": "Echidna Global Scholar Visiting Fellowship 2027",
-    "donante": "Brookings Institution",
-    "fuente": "Oportunidades Propel",
-    "sector": "Educación / Juventud",
-    "dimension": "social",
-    "presupuesto_usd": 26500,
-    "fecha_cierre": "2026-12-01",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 74,
-    "pivot": "Fellowship presencial de seis meses para profesionales con experiencia del Sur Global que trabajan por la igualdad de género en la educación. Ofrece estipendio, residencia de cuatro meses en Washington D. C., formación en liderazgo y acompañamiento.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://www.brookings.edu/about-the-echidna-global-scholars-program-and-the-application-process/",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.099Z"
-  },
-  {
-    "id": "scraped-wepropel-climate-intervention-environmental-impact-fun-837a8e5a7b",
-    "titulo": "Climate Intervention Environmental Impact Fund",
-    "donante": "Climate Intervention Environmental Impact Fund",
-    "fuente": "Oportunidades Propel",
-    "sector": "Ambiente / Sostenibilidad",
-    "dimension": "ambiental",
-    "presupuesto_usd": 75000,
-    "fecha_cierre": "2026-12-01",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 74,
-    "pivot": "Grant dirigido a organizaciones que buscan evaluar los posibles impactos de tecnologías innovadoras de intervención climática antes de realizar pruebas de campo. Financia evaluaciones de impacto ambiental, estudios predictivos y consultas con comunidades y otros actores potencialmente afectados. Además, ofrece asesoramiento y consultas del equipo de CIEIF para acompañar el avance de los proyectos financiados.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://cieif.org/guidelines-for-grant-applicants/",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.099Z"
-  },
-  {
-    "id": "scraped-wepropel-nature-culture-fellowship-program-a7798482b0",
-    "titulo": "Nature Culture Fellowship Program",
-    "donante": "Kinship",
-    "fuente": "Oportunidades Propel",
-    "sector": "Ambiente / Sostenibilidad",
-    "dimension": "ambiental",
-    "presupuesto_usd": 2000,
-    "fecha_cierre": "2026-12-01",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 74,
-    "pivot": "Fellowship dirigido a agentes de cambio interesados en explorar cómo la narración de historias, el activismo artístico y la cultura pueden impulsar el cambio socioambiental y transformar los sistemas. Ofrece un programa de aprendizaje en línea, financiamiento y mentoría personalizada para implementar el proyecto comunitario.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://www.kinship.earth/nature-culture-fellowship",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.103Z"
-  },
-  {
-    "id": "scraped-wepropel-2027-crowder-messersmith-conservation-fund-1c73c8b2a1",
-    "titulo": "2027 Crowder-Messersmith Conservation Fund",
-    "donante": "Nature Forward",
-    "fuente": "Oportunidades Propel",
-    "sector": "Ambiente / Sostenibilidad",
-    "dimension": "ambiental",
-    "presupuesto_usd": 3000,
-    "fecha_cierre": "2026-12-01",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 74,
-    "pivot": "Grant dirigido a organizaciones, comunidades e individuos que desarrollan pequeños proyectos de conservación de la naturaleza y educación ambiental en países en desarrollo. Ofrece financiamiento inicial para proteger especies y hábitats amenazados, involucrando a las comunidades locales.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://natureforward.org/wp-content/uploads/2026/08/2027-C-M-Application-CRITERIA-and-INFORMATION.pdf",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.103Z"
+    "capturado_en": "2026-12-02T01:14:05.292Z"
   },
   {
     "id": "scraped-wepropel-convocatoria-de-proyectos-2027-c241c21ce0",
@@ -165,7 +69,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.105Z"
+    "capturado_en": "2026-12-02T01:14:05.288Z"
   },
   {
     "id": "scraped-wepropel-erase-indifference-challenge-2026-09b7f671ff",
@@ -189,7 +93,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.106Z"
+    "capturado_en": "2026-12-02T01:14:05.289Z"
   },
   {
     "id": "scraped-wepropel-movenow-social-innovation-challenge-2026-9cfbea823f",
@@ -213,7 +117,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.107Z"
+    "capturado_en": "2026-12-02T01:14:05.290Z"
   },
   {
     "id": "scraped-wepropel-div-fund-request-for-proposals-2026-927176e5ef",
@@ -237,7 +141,7 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.114Z"
+    "capturado_en": "2026-12-02T01:14:05.297Z"
   },
   {
     "id": "scraped-wepropel-fondo-de-innovacion-para-el-desarrollo-649f3cd09c",
@@ -261,7 +165,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.114Z"
+    "capturado_en": "2026-12-02T01:14:05.297Z"
   },
   {
     "id": "scraped-wepropel-gilead-corporate-giving-576c83ed59",
@@ -285,7 +189,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.115Z"
+    "capturado_en": "2026-12-02T01:14:05.298Z"
   },
   {
     "id": "scraped-wepropel-aws-nonprofit-credit-program-8c3b33ea05",
@@ -309,7 +213,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.115Z"
+    "capturado_en": "2026-12-02T01:14:05.299Z"
   },
   {
     "id": "scraped-wepropel-aws-social-impact-credits-2026-c3185dceef",
@@ -333,31 +237,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.116Z"
-  },
-  {
-    "id": "scraped-wepropel-thrive-seed-grant-6dd22bcb3e",
-    "titulo": "Thrive Seed Grant",
-    "donante": "Thrive Philanthropy",
-    "fuente": "Oportunidades Propel",
-    "sector": "Educación / Juventud",
-    "dimension": "social",
-    "presupuesto_usd": 5000,
-    "fecha_cierre": "2026-12-01",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 67,
-    "pivot": "Grant dirigido a organizaciones pequeñas o emergentes y personas que desarrollan iniciativas para promover alternativas a la ganadería industrial. Ofrece financiamiento para promover sistemas alimentarios basados en plantas y el acceso a alimentos vegetales nutritivos.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://www.thrivephilanthropy.org/seedgrant/",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.098Z"
+    "capturado_en": "2026-12-02T01:14:05.299Z"
   },
   {
     "id": "scraped-wepropel-request-for-proposals-incubation-22203170f9",
@@ -381,7 +261,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.109Z"
+    "capturado_en": "2026-12-02T01:14:05.291Z"
   },
   {
     "id": "scraped-wepropel-ai-for-changemakers-program-2025-da023f4ab3",
@@ -405,7 +285,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.117Z"
+    "capturado_en": "2026-12-02T01:14:05.301Z"
   },
   {
     "id": "scraped-wepropel-microgrants-for-ecosystem-restoration-2026-c2785389a1",
@@ -429,7 +309,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.118Z"
+    "capturado_en": "2026-12-02T01:14:05.301Z"
   },
   {
     "id": "scraped-wepropel-nextgen-higher-education-grant-8b1ac29d6b",
@@ -453,7 +333,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.106Z"
+    "capturado_en": "2026-12-02T01:14:05.289Z"
   },
   {
     "id": "scraped-wepropel-irena-for-climate-investment-platform-f94e1f12a9",
@@ -477,7 +357,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.117Z"
+    "capturado_en": "2026-12-02T01:14:05.300Z"
   },
   {
     "id": "scraped-premios-portafolio-premios-portafolio-2026-6c0d0fa3ff",
@@ -501,7 +381,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "premios-portafolio",
-    "capturado_en": "2026-12-01T03:42:19.373Z"
+    "capturado_en": "2026-12-02T01:13:58.092Z"
   },
   {
     "id": "scraped-wepropel-yale-world-fellows-2027-eb85526a6c",
@@ -525,7 +405,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.104Z"
+    "capturado_en": "2026-12-02T01:14:05.287Z"
   },
   {
     "id": "scraped-wepropel-fal-research-grants-065025a43b",
@@ -549,7 +429,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-01T03:42:26.112Z"
+    "capturado_en": "2026-12-02T01:14:05.293Z"
   },
   {
     "id": "avery-dennison-foundation-manual",
