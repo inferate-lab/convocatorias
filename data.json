@@ -21,7 +21,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.407Z"
+    "capturado_en": "2026-12-03T06:15:45.436Z"
   },
   {
     "id": "scraped-wepropel-apoyos-de-respuesta-rapida-para-defensoras-y--f99b15ed34",
@@ -45,7 +45,7 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.408Z"
+    "capturado_en": "2026-12-03T06:15:45.437Z"
   },
   {
     "id": "scraped-wepropel-convocatoria-de-proyectos-2027-c241c21ce0",
@@ -69,7 +69,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.403Z"
+    "capturado_en": "2026-12-03T06:15:45.431Z"
   },
   {
     "id": "scraped-wepropel-erase-indifference-challenge-2026-09b7f671ff",
@@ -93,7 +93,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.404Z"
+    "capturado_en": "2026-12-03T06:15:45.432Z"
   },
   {
     "id": "scraped-wepropel-movenow-social-innovation-challenge-2026-9cfbea823f",
@@ -117,7 +117,31 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.406Z"
+    "capturado_en": "2026-12-03T06:15:45.434Z"
+  },
+  {
+    "id": "scraped-wepropel-global-citizen-prize-2027-cisco-youth-leaders-405f400e49",
+    "titulo": "Global Citizen Prize: 2027 Cisco Youth Leadership Award",
+    "donante": "Cisco Systems | Global Citizen",
+    "fuente": "Oportunidades Propel",
+    "sector": "Ambiente / Sostenibilidad",
+    "dimension": "ambiental",
+    "presupuesto_usd": 250000,
+    "fecha_cierre": "2026-12-18",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 74,
+    "pivot": "Premio dirigido a líderes de entre 18 y 35 años que utilizan la tecnología para combatir la pobreza extrema y contribuir al cumplimiento de los Objetivos de Desarrollo Sostenible. Ofrece financiamiento no restringido y productos tecnológicos para potenciar el impacto de las organizaciones que representan.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://www.globalcitizen.org/pt/prize/youth-leadership/",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "roja",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-03T06:15:45.435Z"
   },
   {
     "id": "scraped-wepropel-div-fund-request-for-proposals-2026-927176e5ef",
@@ -141,7 +165,7 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.410Z"
+    "capturado_en": "2026-12-03T06:15:45.439Z"
   },
   {
     "id": "scraped-wepropel-fondo-de-innovacion-para-el-desarrollo-649f3cd09c",
@@ -165,7 +189,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.410Z"
+    "capturado_en": "2026-12-03T06:15:45.440Z"
   },
   {
     "id": "scraped-wepropel-gilead-corporate-giving-576c83ed59",
@@ -189,7 +213,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.411Z"
+    "capturado_en": "2026-12-03T06:15:45.442Z"
   },
   {
     "id": "scraped-wepropel-aws-nonprofit-credit-program-8c3b33ea05",
@@ -213,7 +237,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.411Z"
+    "capturado_en": "2026-12-03T06:15:45.443Z"
   },
   {
     "id": "scraped-wepropel-aws-social-impact-credits-2026-c3185dceef",
@@ -237,7 +261,127 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.412Z"
+    "capturado_en": "2026-12-03T06:15:45.444Z"
+  },
+  {
+    "id": "scraped-wepropel-atlassian-solution-grants-fe6f5c2032",
+    "titulo": "Atlassian Solution Grants",
+    "donante": "Atlassian Foundation",
+    "fuente": "Oportunidades Propel",
+    "sector": "Desarrollo social / Derechos",
+    "dimension": "social",
+    "presupuesto_usd": 0,
+    "fecha_cierre": "2026-12-31",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 74,
+    "pivot": "Programa de apoyo en especie para organizaciones de impacto social que busca acelerar su evolución tecnológica mediante consultoría especializada en productos Atlassian. Ofrece acompañamiento de alto contacto para implementación a escala organizacional, adopción y, cuando aplique, migración a la nube. Está orientado a equipos medianos y grandes que requieren soporte a largo plazo para estandarizar prácticas y mejorar la colaboración interna.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://www.atlassian.com/teams/nonprofits/support-programs",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "fondo",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-03T06:15:45.446Z"
+  },
+  {
+    "id": "scraped-wepropel-the-power-of-us-program-6c844e2be3",
+    "titulo": "The Power of Us Program",
+    "donante": "Salesforce.org",
+    "fuente": "Oportunidades Propel",
+    "sector": "Educación / Juventud",
+    "dimension": "social",
+    "presupuesto_usd": 0,
+    "fecha_cierre": "2026-12-31",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 74,
+    "pivot": "Programa de descuentos en tecnología de gestión de relaciones con donantes y comunidades (Customer Relationship Management, CRM) para organizaciones sin fines de lucro. Ofrece acceso con descuento y, en algunos casos, donación de suscripciones para apoyar la implementación de herramientas digitales de gestión, recaudación de fondos y relacionamiento con audiencias. Está orientado a fortalecer capacidades internas de datos, seguimiento de beneficiarios y procesos de captación de recursos con una solución estándar del mercado.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://www.salesforce.com/company/power-of-us/",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "fondo",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-03T06:15:45.447Z"
+  },
+  {
+    "id": "scraped-wepropel-global-fund-for-community-foundations-189d6a2bdd",
+    "titulo": "Global Fund for Community Foundations",
+    "donante": "Global Fund for Community Foundations (GFCF)",
+    "fuente": "Oportunidades Propel",
+    "sector": "Ambiente / Sostenibilidad",
+    "dimension": "ambiental",
+    "presupuesto_usd": 20000,
+    "fecha_cierre": "2026-12-31",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 74,
+    "pivot": "Grant dirigido a organizaciones comunitarias que fortalezcan el desarrollo local y la filantropía comunitaria mediante la movilización de recursos, la construcción de redes y la implementación de soluciones lideradas desde el territorio. Ofrece financiamiento, oportunidades de aprendizaje, acceso a redes globales y acompañamiento estratégico.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://globalfundcommunityfoundations.org/what-we-do/grants/",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "fondo",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-03T06:15:45.448Z"
+  },
+  {
+    "id": "scraped-wepropel-digital-resiliency-grants-d29a1a35e9",
+    "titulo": "Digital Resiliency Grants",
+    "donante": "CIVICUS – World Alliance for Citizen Participation",
+    "fuente": "Oportunidades Propel",
+    "sector": "Educación / Juventud",
+    "dimension": "social",
+    "presupuesto_usd": 20000,
+    "fecha_cierre": "2026-12-31",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 74,
+    "pivot": "El programa proporciona apoyo de emergencia a actores de la sociedad civil que enfrentan amenazas digitales o defienden los derechos democráticos en el entorno digital. Busca fortalecer la capacidad de respuesta frente a ataques, vigilancia o censura digital.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://www.civicus.org/index.php/what-we-do/enabling-and-resourcing/digital-democracy-initiative/digital-resiliency-grants",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "fondo",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-03T06:15:45.448Z"
+  },
+  {
+    "id": "scraped-wepropel-mecanismo-de-respuesta-rapida-para-la-partici-20e3f62c8c",
+    "titulo": "Mecanismo de Respuesta Rápida para la Participación de las Mujeres en los Procesos de paz y en los Acuerdos de paz (RRW)",
+    "donante": "Fondo de las Naciones Unidas para la Mujer, la Paz y la Acción Humanitaria (WPHF)",
+    "fuente": "Oportunidades Propel",
+    "sector": "Educación / Juventud",
+    "dimension": "social",
+    "presupuesto_usd": 100000,
+    "fecha_cierre": "2026-12-31",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 74,
+    "pivot": "Financia iniciativas estratégicas y urgentes de hasta 6 meses dirigidas por promotoras de paz y organizaciones de mujeres. Busca aumentar la participación e influencia femenina en procesos formales de paz y en la implementación de acuerdos de paz a nivel internacional, nacional o subnacional.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://wphfund.org/es/rrw/",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "roja",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-03T06:15:45.449Z"
   },
   {
     "id": "scraped-wepropel-request-for-proposals-incubation-22203170f9",
@@ -261,7 +405,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.406Z"
+    "capturado_en": "2026-12-03T06:15:45.434Z"
   },
   {
     "id": "scraped-wepropel-ai-for-changemakers-program-2025-da023f4ab3",
@@ -285,7 +429,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.413Z"
+    "capturado_en": "2026-12-03T06:15:45.450Z"
   },
   {
     "id": "scraped-wepropel-microgrants-for-ecosystem-restoration-2026-c2785389a1",
@@ -309,7 +453,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.414Z"
+    "capturado_en": "2026-12-03T06:15:45.451Z"
   },
   {
     "id": "scraped-wepropel-nextgen-higher-education-grant-8b1ac29d6b",
@@ -333,7 +477,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.405Z"
+    "capturado_en": "2026-12-03T06:15:45.433Z"
   },
   {
     "id": "scraped-wepropel-irena-for-climate-investment-platform-f94e1f12a9",
@@ -357,7 +501,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.413Z"
+    "capturado_en": "2026-12-03T06:15:45.445Z"
   },
   {
     "id": "scraped-premios-portafolio-premios-portafolio-2026-6c0d0fa3ff",
@@ -381,31 +525,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "premios-portafolio",
-    "capturado_en": "2026-12-02T11:41:06.000Z"
-  },
-  {
-    "id": "scraped-wepropel-yale-world-fellows-2027-eb85526a6c",
-    "titulo": "Yale World Fellows 2027",
-    "donante": "Yale Jackson School of Global Affairs",
-    "fuente": "Oportunidades Propel",
-    "sector": "Educación / Juventud",
-    "dimension": "social",
-    "presupuesto_usd": 0,
-    "fecha_cierre": "2026-12-02",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 58,
-    "pivot": "Fellowship presencial dirigido a líderes internacionales con trayectoria profesional e impacto demostrado. Ofrece estipendio, alojamiento, seguro médico, viajes, formación en liderazgo, mentoría y conexiones profesionales en Yale University.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.402Z"
+    "capturado_en": "2026-12-03T06:15:38.425Z"
   },
   {
     "id": "scraped-wepropel-fal-research-grants-065025a43b",
@@ -429,7 +549,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-02T11:41:13.409Z"
+    "capturado_en": "2026-12-03T06:15:45.438Z"
   },
   {
     "id": "avery-dennison-foundation-manual",
