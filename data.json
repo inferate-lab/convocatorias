@@ -21,7 +21,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.914Z"
+    "capturado_en": "2026-12-07T06:20:44.860Z"
   },
   {
     "id": "scraped-wepropel-apoyos-de-respuesta-rapida-para-defensoras-y--f99b15ed34",
@@ -45,7 +45,7 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.915Z"
+    "capturado_en": "2026-12-07T06:20:44.861Z"
   },
   {
     "id": "scraped-wepropel-movenow-social-innovation-challenge-2026-9cfbea823f",
@@ -69,7 +69,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.912Z"
+    "capturado_en": "2026-12-07T06:20:44.857Z"
   },
   {
     "id": "scraped-wepropel-global-citizen-prize-2027-cisco-youth-leaders-405f400e49",
@@ -93,7 +93,7 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.913Z"
+    "capturado_en": "2026-12-07T06:20:44.859Z"
   },
   {
     "id": "scraped-wepropel-div-fund-request-for-proposals-2026-927176e5ef",
@@ -117,7 +117,7 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.916Z"
+    "capturado_en": "2026-12-07T06:20:44.863Z"
   },
   {
     "id": "scraped-wepropel-fondo-de-innovacion-para-el-desarrollo-649f3cd09c",
@@ -141,7 +141,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.917Z"
+    "capturado_en": "2026-12-07T06:20:44.864Z"
   },
   {
     "id": "scraped-wepropel-gilead-corporate-giving-576c83ed59",
@@ -165,7 +165,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.917Z"
+    "capturado_en": "2026-12-07T06:20:44.865Z"
   },
   {
     "id": "scraped-wepropel-aws-nonprofit-credit-program-8c3b33ea05",
@@ -189,7 +189,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.918Z"
+    "capturado_en": "2026-12-07T06:20:44.866Z"
   },
   {
     "id": "scraped-wepropel-aws-social-impact-credits-2026-c3185dceef",
@@ -213,7 +213,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.918Z"
+    "capturado_en": "2026-12-07T06:20:44.867Z"
   },
   {
     "id": "scraped-wepropel-atlassian-solution-grants-fe6f5c2032",
@@ -237,7 +237,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.920Z"
+    "capturado_en": "2026-12-07T06:20:44.868Z"
   },
   {
     "id": "scraped-wepropel-the-power-of-us-program-6c844e2be3",
@@ -261,7 +261,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.920Z"
+    "capturado_en": "2026-12-07T06:20:44.869Z"
   },
   {
     "id": "scraped-wepropel-global-fund-for-community-foundations-189d6a2bdd",
@@ -285,7 +285,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.921Z"
+    "capturado_en": "2026-12-07T06:20:44.870Z"
   },
   {
     "id": "scraped-wepropel-digital-resiliency-grants-d29a1a35e9",
@@ -309,7 +309,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.921Z"
+    "capturado_en": "2026-12-07T06:20:44.871Z"
   },
   {
     "id": "scraped-wepropel-mecanismo-de-respuesta-rapida-para-la-partici-20e3f62c8c",
@@ -333,31 +333,7 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.922Z"
-  },
-  {
-    "id": "scraped-wepropel-kim-wall-memorial-fund-2027-acd7ec9972",
-    "titulo": "Kim Wall Memorial Fund 2027",
-    "donante": "IWMF",
-    "fuente": "Oportunidades Propel",
-    "sector": "Desarrollo social / Derechos",
-    "dimension": "social",
-    "presupuesto_usd": 5000,
-    "fecha_cierre": "2026-12-06",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 67,
-    "pivot": "Grant dirigido a mujeres y personas no binarias periodistas que buscan desarrollar reportajes sobre subculturas, comunidades e historias con escasa cobertura mediática. Ofrece financiamiento para cubrir los gastos asociados al desarrollo de proyectos periodísticos.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://www.iwmf.org/programs/kim-wall-memorial-fund/",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "fondo",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.909Z"
+    "capturado_en": "2026-12-07T06:20:44.872Z"
   },
   {
     "id": "scraped-wepropel-request-for-proposals-incubation-22203170f9",
@@ -381,7 +357,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.913Z"
+    "capturado_en": "2026-12-07T06:20:44.858Z"
   },
   {
     "id": "scraped-wepropel-ai-for-changemakers-program-2025-da023f4ab3",
@@ -405,7 +381,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.923Z"
+    "capturado_en": "2026-12-07T06:20:44.872Z"
   },
   {
     "id": "scraped-wepropel-microgrants-for-ecosystem-restoration-2026-c2785389a1",
@@ -429,7 +405,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.923Z"
+    "capturado_en": "2026-12-07T06:20:44.873Z"
   },
   {
     "id": "scraped-wepropel-nextgen-higher-education-grant-8b1ac29d6b",
@@ -453,7 +429,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.911Z"
+    "capturado_en": "2026-12-07T06:20:44.856Z"
   },
   {
     "id": "scraped-wepropel-irena-for-climate-investment-platform-f94e1f12a9",
@@ -477,7 +453,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.919Z"
+    "capturado_en": "2026-12-07T06:20:44.868Z"
   },
   {
     "id": "scraped-premios-portafolio-premios-portafolio-2026-6c0d0fa3ff",
@@ -501,7 +477,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "premios-portafolio",
-    "capturado_en": "2026-12-06T23:55:24.558Z"
+    "capturado_en": "2026-12-07T06:20:38.239Z"
   },
   {
     "id": "scraped-wepropel-parliament-of-the-world-s-religions-youth-amb-2f948100ce",
@@ -525,7 +501,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.910Z"
+    "capturado_en": "2026-12-07T06:20:44.855Z"
   },
   {
     "id": "scraped-wepropel-fal-research-grants-065025a43b",
@@ -549,7 +525,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-06T23:55:31.916Z"
+    "capturado_en": "2026-12-07T06:20:44.862Z"
   },
   {
     "id": "avery-dennison-foundation-manual",
