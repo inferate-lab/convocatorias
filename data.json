@@ -21,7 +21,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.202Z"
+    "capturado_en": "2026-12-10T13:02:23.647Z"
   },
   {
     "id": "scraped-wepropel-apoyos-de-respuesta-rapida-para-defensoras-y--f99b15ed34",
@@ -45,7 +45,31 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.203Z"
+    "capturado_en": "2026-12-10T13:02:23.648Z"
+  },
+  {
+    "id": "scraped-wepropel-mozilla-foundation-fellowship-2027-2028-7cf72bd285",
+    "titulo": "Mozilla Foundation Fellowship 2027-2028",
+    "donante": "Mozilla Foundation",
+    "fuente": "Oportunidades Propel",
+    "sector": "Educación / Juventud",
+    "dimension": "social",
+    "presupuesto_usd": 125000,
+    "fecha_cierre": "2026-12-17",
+    "estado": "CONVOCATORIA VIGENTE",
+    "pais_elegible": "Validar elegibilidad",
+    "afinidad_pivot": 74,
+    "pivot": "Fellowship de 12 meses para profesionales que desarrollan soluciones tecnológicas centradas en las comunidades, especialmente en áreas emergentes o poco financiadas. Ofrece dos modalidades: desarrollar un proyecto en colaboración con una organización de la sociedad civil o impulsar una iniciativa propia. Incluye financiamiento, formación en liderazgo, acompañamiento técnico y acceso a una comunidad global de fellows. Las áreas de enfoque incluyen neurotecnología, biotecnología, inteligencia artificial, infraestructura tecnológica, seguridad digital y modelos de negocio para la web en la era de los agentes de IA.",
+    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
+    "fuente_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+    "tags": [
+      "RASTREO EN VIVO",
+      "OPORTUNIDADES PROPEL"
+    ],
+    "tipo": "roja",
+    "rastreado": true,
+    "origen_rastreo": "wepropel",
+    "capturado_en": "2026-12-10T13:02:23.643Z"
   },
   {
     "id": "scraped-wepropel-movenow-social-innovation-challenge-2026-9cfbea823f",
@@ -69,7 +93,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.200Z"
+    "capturado_en": "2026-12-10T13:02:23.644Z"
   },
   {
     "id": "scraped-wepropel-global-citizen-prize-2027-cisco-youth-leaders-405f400e49",
@@ -93,7 +117,7 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.201Z"
+    "capturado_en": "2026-12-10T13:02:23.646Z"
   },
   {
     "id": "scraped-wepropel-div-fund-request-for-proposals-2026-927176e5ef",
@@ -117,7 +141,7 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.204Z"
+    "capturado_en": "2026-12-10T13:02:23.650Z"
   },
   {
     "id": "scraped-wepropel-fondo-de-innovacion-para-el-desarrollo-649f3cd09c",
@@ -141,7 +165,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.205Z"
+    "capturado_en": "2026-12-10T13:02:23.651Z"
   },
   {
     "id": "scraped-wepropel-gilead-corporate-giving-576c83ed59",
@@ -165,7 +189,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.209Z"
+    "capturado_en": "2026-12-10T13:02:23.652Z"
   },
   {
     "id": "scraped-wepropel-aws-nonprofit-credit-program-8c3b33ea05",
@@ -189,7 +213,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.210Z"
+    "capturado_en": "2026-12-10T13:02:23.653Z"
   },
   {
     "id": "scraped-wepropel-aws-social-impact-credits-2026-c3185dceef",
@@ -213,7 +237,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.210Z"
+    "capturado_en": "2026-12-10T13:02:23.654Z"
   },
   {
     "id": "scraped-wepropel-atlassian-solution-grants-fe6f5c2032",
@@ -237,7 +261,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.211Z"
+    "capturado_en": "2026-12-10T13:02:23.656Z"
   },
   {
     "id": "scraped-wepropel-the-power-of-us-program-6c844e2be3",
@@ -261,7 +285,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.212Z"
+    "capturado_en": "2026-12-10T13:02:23.657Z"
   },
   {
     "id": "scraped-wepropel-global-fund-for-community-foundations-189d6a2bdd",
@@ -285,7 +309,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.212Z"
+    "capturado_en": "2026-12-10T13:02:23.658Z"
   },
   {
     "id": "scraped-wepropel-digital-resiliency-grants-d29a1a35e9",
@@ -309,7 +333,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.213Z"
+    "capturado_en": "2026-12-10T13:02:23.659Z"
   },
   {
     "id": "scraped-wepropel-mecanismo-de-respuesta-rapida-para-la-partici-20e3f62c8c",
@@ -333,31 +357,7 @@
     "tipo": "roja",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.213Z"
-  },
-  {
-    "id": "scraped-wepropel-founders-pledge-requests-for-funding-5a265d5f2f",
-    "titulo": "Founders Pledge Requests for Funding",
-    "donante": "Founders Pledge",
-    "fuente": "Oportunidades Propel",
-    "sector": "Educación / Juventud",
-    "dimension": "social",
-    "presupuesto_usd": 300000,
-    "fecha_cierre": "2026-12-31",
-    "estado": "CONVOCATORIA VIGENTE",
-    "pais_elegible": "Validar elegibilidad",
-    "afinidad_pivot": 74,
-    "pivot": "Programa de financiamiento que invita a organizaciones que operan programas en países de ingresos bajos y medios a presentar expresiones de interés en las áreas de educación y capacitación laboral, emprendimiento o agricultura. Founders Pledge prioriza programas con impacto medible, alcance significativo y evidencia de resultados.",
-    "obstaculo": "Validar requisitos, documentación y elegibilidad en la fuente oficial.",
-    "fuente_url": "https://www.founderspledge.com/requests-for-funding",
-    "tags": [
-      "RASTREO EN VIVO",
-      "OPORTUNIDADES PROPEL"
-    ],
-    "tipo": "roja",
-    "rastreado": true,
-    "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.214Z"
+    "capturado_en": "2026-12-10T13:02:23.660Z"
   },
   {
     "id": "scraped-wepropel-request-for-proposals-incubation-22203170f9",
@@ -381,7 +381,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.201Z"
+    "capturado_en": "2026-12-10T13:02:23.644Z"
   },
   {
     "id": "scraped-wepropel-forest-conservation-fund-3rd-call-2f41323bac",
@@ -405,7 +405,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.214Z"
+    "capturado_en": "2026-12-10T13:02:23.661Z"
   },
   {
     "id": "scraped-wepropel-ai-for-changemakers-program-2025-da023f4ab3",
@@ -429,7 +429,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.215Z"
+    "capturado_en": "2026-12-10T13:02:23.661Z"
   },
   {
     "id": "scraped-wepropel-microgrants-for-ecosystem-restoration-2026-c2785389a1",
@@ -453,7 +453,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.215Z"
+    "capturado_en": "2026-12-10T13:02:23.662Z"
   },
   {
     "id": "scraped-wepropel-nextgen-higher-education-grant-8b1ac29d6b",
@@ -477,7 +477,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.199Z"
+    "capturado_en": "2026-12-10T13:02:23.641Z"
   },
   {
     "id": "scraped-wepropel-irena-for-climate-investment-platform-f94e1f12a9",
@@ -501,7 +501,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.211Z"
+    "capturado_en": "2026-12-10T13:02:23.655Z"
   },
   {
     "id": "scraped-premios-portafolio-premios-portafolio-2026-6c0d0fa3ff",
@@ -525,7 +525,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "premios-portafolio",
-    "capturado_en": "2026-12-10T04:00:11.146Z"
+    "capturado_en": "2026-12-10T13:02:16.353Z"
   },
   {
     "id": "scraped-wepropel-fal-research-grants-065025a43b",
@@ -549,7 +549,7 @@
     "tipo": "fondo",
     "rastreado": true,
     "origen_rastreo": "wepropel",
-    "capturado_en": "2026-12-10T04:00:17.203Z"
+    "capturado_en": "2026-12-10T13:02:23.649Z"
   },
   {
     "id": "avery-dennison-foundation-manual",
