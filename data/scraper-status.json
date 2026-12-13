@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-13T05:08:15.164Z",
+  "last_run": "2026-12-13T11:43:51.179Z",
   "active_opportunities": 24,
   "scraped_opportunities": 24,
   "sources_ok": 6,
@@ -39,7 +39,7 @@
       "name": "ONG Link",
       "status": "failed",
       "found": 0,
-      "message": ""
+      "message": "connect ETIMEDOUT 147.79.72.244:443; connect ENETUNREACH 2a02:4780:4a:ad9b:e472:c54f:79b8:92a:443 - Local (:::0); connect ETIMEDOUT 145.223.124.252:443; connect ENETUNREACH 2a02:4780:4d:9009:323f:f82f:b70:d9c8:443 - Local (:::0)"
     },
     {
       "id": "wepropel",
