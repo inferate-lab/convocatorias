@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-18T03:57:42.005Z",
+  "last_run": "2026-12-18T11:59:40.707Z",
   "active_opportunities": 23,
   "scraped_opportunities": 23,
-  "sources_ok": 7,
-  "sources_failed": 2,
+  "sources_ok": 6,
+  "sources_failed": 3,
   "sources_skipped": 0,
   "sources": [
     {
@@ -39,7 +39,7 @@
       "name": "ONG Link",
       "status": "failed",
       "found": 0,
-      "message": "Request failed with status code 404"
+      "message": "connect ETIMEDOUT 88.223.87.68:443; connect ENETUNREACH 2a02:4780:4a:f773:85a7:cf17:cc0:24d2:443 - Local (:::0); connect ETIMEDOUT 147.79.79.14:443; connect ENETUNREACH 2a02:4780:4b:5bef:2f2b:cc2b:5eae:3eaf:443 - Local (:::0)"
     },
     {
       "id": "wepropel",
@@ -51,9 +51,9 @@
     {
       "id": "red-exposocial",
       "name": "Red ExpoSocial",
-      "status": "success",
+      "status": "failed",
       "found": 0,
-      "message": "HTTP 200"
+      "message": "socket hang up"
     },
     {
       "id": "global-health-learning",
