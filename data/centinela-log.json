@@ -1,5 +1,23 @@
 [
   {
+    "corrida_en": "2026-12-19T16:31:27.032Z",
+    "activas": 24,
+    "archivadas_total": 0,
+    "discover": {
+      "corrida_en": "2026-12-19T16:31:26.658Z",
+      "encontradas_por_ia": 0,
+      "nuevas_agregadas": 0,
+      "fuentes_sugeridas": 0,
+      "error": "API de Anthropic respondió 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiBQPUETbRk4VQLoYS5VN\"}"
+    },
+    "verify": {
+      "corrida_en": "2026-12-19T16:31:26.731Z",
+      "verificadas": 0,
+      "cerradas": 0,
+      "error": "API de Anthropic respondió 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiBQPVaa81YQFZrSBKjRS\"}"
+    }
+  },
+  {
     "corrida_en": "2026-12-19T11:30:07.266Z",
     "activas": 24,
     "archivadas_total": 0,
@@ -3579,24 +3597,6 @@
       "verificadas": 0,
       "cerradas": 0,
       "error": "API de Anthropic respondió 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CfnEiHMxZZX3iE82JWg9G\"}"
-    }
-  },
-  {
-    "corrida_en": "2026-10-06T22:20:42.856Z",
-    "activas": 35,
-    "archivadas_total": 0,
-    "discover": {
-      "corrida_en": "2026-10-06T22:20:42.373Z",
-      "encontradas_por_ia": 0,
-      "nuevas_agregadas": 0,
-      "fuentes_sugeridas": 0,
-      "error": "API de Anthropic respondió 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CfmmASnhmyfKdGgyvXywP\"}"
-    },
-    "verify": {
-      "corrida_en": "2026-10-06T22:20:42.484Z",
-      "verificadas": 0,
-      "cerradas": 0,
-      "error": "API de Anthropic respondió 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CfmmAUW8fV8YkRWbNEYST\"}"
     }
   }
 ]
